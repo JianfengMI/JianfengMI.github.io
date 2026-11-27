@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0b1020">
+  <title>Jianfeng's Games</title>
+  <style>
+    :root { color-scheme: dark; }
+    body {
+      margin: 0;
+      min-height: 100vh;
+      background: radial-gradient(circle at 50% 0%, #2a1f5c, #0b1020 60%);
+      color: #e6e9f8;
+      font: 16px/1.6 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+    }
+    main { max-width: 640px; margin: 0 auto; padding: 56px 20px; }
+    h1 { font-size: 34px; margin: 0 0 6px; }
+    .sub { color: #a3abd6; margin: 0 0 32px; }
+    .game {
+      display: flex; gap: 16px; align-items: center;
+      padding: 18px; border-radius: 16px;
+      background: rgba(16, 20, 44, 0.8); border: 1px solid rgba(150, 165, 255, 0.25);
+    }
+    .icon { width: 64px; height: 64px; flex: none; }
+    h2 { margin: 0 0 4px; font-size: 22px; }
+    p { margin: 0 0 10px; }
+    a { color: #9fb0ff; }
+    .links a { margin-right: 14px; }
+    footer { margin-top: 40px; color: #a3abd6; font-size: 14px; }
+  </style>
+</head>
+<body>
+<main>
+  <h1>Jianfeng's Games</h1>
+  <p class="sub">Small games made by an independent developer.</p>
+
+  <div class="game">
+    <svg class="icon" viewBox="0 0 100 100" aria-hidden="true">
+      <circle cx="50" cy="50" r="42" fill="#ff4d6d"/><path d="M50 8a42 42 0 0 1 0 84z" fill="#f4f4f8"/>
+    </svg>
+    <div>
+      <h2>Beam Roller</h2>
+      <p>Tilt to roll a ball along floating beams. Grab gems, beat the clock, race your ghost and take on the daily challenge.</p>
+      <p class="links">
+        <a href="https://jianfengmi.github.io/ballancing/">Play in your browser</a>
+        <a href="https://jianfengmi.github.io/ballancing/privacy.html">Privacy policy</a>
+      </p>
+    </div>
+  </div>
+
+  <footer>Contact: <a href="mailto:wujianfeng0905@gmail.com">wujianfeng0905@gmail.com</a></footer>
+</main>
+</body>
+</html>
